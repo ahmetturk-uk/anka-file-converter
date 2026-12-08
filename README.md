@@ -28,6 +28,15 @@ Your files never leave your computer. No internet connection is needed.
 
 Requires a Mac with Apple Silicon (M1 or later).
 
+## Extensions
+
+Set both up from the app's home screen → **Extensions**.
+
+- **Chrome, Edge, Brave** — right-click any PDF, Office file or image link → **Anka File Converter**. You can also [download the extension](https://github.com/ahmetturk-uk/anka-file-converter/releases/latest/download/AnkaBrowserExtension.zip), unzip it, open `chrome://extensions`, turn on Developer mode and click **Load unpacked**.
+- **Word, Excel, PowerPoint** — a side panel that sends the open document to Anka to convert, split or merge. macOS asks for your password once to approve a local certificate.
+
+Anka File Converter must be installed; extensions send files to it on your Mac.
+
 ## Uninstall
 
 On the app's home screen, click **Uninstall…** at the bottom and confirm. The app, the Finder right-click actions and all app data are removed. Files you converted stay where you saved them.
@@ -42,5 +51,7 @@ On the app's home screen, click **Uninstall…** at the bottom and confirm. The 
 4. **Sistem Ayarları → Gizlilik ve Güvenlik**'e gidin, aşağı kaydırıp **Yine de Aç**'a tıklayın. Bunu yalnızca bir kez yapmanız gerekir.
 
 Apple Silicon (M1 ve sonrası) işlemcili bir Mac gerekir. Dosyalarınız bilgisayarınızdan dışarı çıkmaz.
+
+**Eklentiler:** Uygulamanın ana ekranındaki **Eklentiler** bölümünden Chrome/Edge/Brave eklentisini ve Word/Excel/PowerPoint eklentisini kurabilirsiniz.
 
 **Kaldırma:** Uygulamanın ana ekranının en altındaki **Kaldır…** bağlantısına tıklayıp onaylayın. Uygulama, Finder sağ tık eylemleri ve tüm uygulama verileri silinir; dönüştürdüğünüz dosyalar kalır.
