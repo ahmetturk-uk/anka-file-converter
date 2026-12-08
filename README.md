@@ -28,6 +28,10 @@ Your files never leave your computer. No internet connection is needed.
 
 Requires a Mac with Apple Silicon (M1 or later).
 
+## Uninstall
+
+On the app's home screen, click **Uninstall…** at the bottom and confirm. The app, the Finder right-click actions and all app data are removed. Files you converted stay where you saved them.
+
 ---
 
 ## Kurulum (Türkçe)
@@ -38,3 +42,5 @@ Requires a Mac with Apple Silicon (M1 or later).
 4. **Sistem Ayarları → Gizlilik ve Güvenlik**'e gidin, aşağı kaydırıp **Yine de Aç**'a tıklayın. Bunu yalnızca bir kez yapmanız gerekir.
 
 Apple Silicon (M1 ve sonrası) işlemcili bir Mac gerekir. Dosyalarınız bilgisayarınızdan dışarı çıkmaz.
+
+**Kaldırma:** Uygulamanın ana ekranının en altındaki **Kaldır…** bağlantısına tıklayıp onaylayın. Uygulama, Finder sağ tık eylemleri ve tüm uygulama verileri silinir; dönüştürdüğünüz dosyalar kalır.
